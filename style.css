@@ -1,0 +1,225 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #0d1117;
+  color: #c9d1d9;
+  font-family: "JetBrains Mono", monospace;
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #58a6ff;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #8b949e;
+  margin-bottom: 30px;
+}
+
+.controls {
+  width: 95%;
+  max-width: 1400px;
+
+  margin: 0 auto 25px auto;
+
+  padding: 20px;
+
+  background: #161b22;
+
+  border: 1px solid #30363d;
+
+  border-radius: 12px;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+button {
+  background: #21262d;
+
+  color: #c9d1d9;
+
+  border: 1px solid #30363d;
+
+  padding: 10px 18px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-family: inherit;
+
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #30363d;
+
+  transform: translateY(-2px);
+}
+
+button:disabled {
+  opacity: 0.5;
+
+  cursor: not-allowed;
+
+  transform: none;
+}
+
+.slider-container,
+.speed-container {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+label {
+  color: #8b949e;
+}
+
+.size-slider,
+.speed-slider {
+  width: 180px;
+}
+
+.size-value,
+.speed-value {
+  color: #58a6ff;
+
+  font-weight: bold;
+}
+
+.visualizer {
+  width: 95%;
+  max-width: 1400px;
+
+  margin: auto;
+}
+
+.array-container {
+  height: 500px;
+
+  background: #161b22;
+
+  border: 1px solid #30363d;
+
+  border-radius: 12px;
+
+  display: flex;
+
+  align-items: flex-end;
+
+  justify-content: center;
+
+  gap: 3px;
+
+  padding: 20px;
+}
+
+.bar {
+  width: 20px;
+
+  background: #58a6ff;
+
+  border-radius: 4px 4px 0 0;
+
+  transition:
+    height 0.15s linear,
+    background-color 0.15s linear;
+}
+
+.info-section {
+  width: 95%;
+  max-width: 1400px;
+
+  margin: 25px auto;
+
+  display: flex;
+
+  gap: 20px;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+}
+
+.stats,
+.complexity-card {
+  flex: 1;
+
+  min-width: 280px;
+
+  background: #161b22;
+
+  border: 1px solid #30363d;
+
+  border-radius: 12px;
+
+  padding: 20px;
+}
+
+.stats h2,
+.complexity-card h2 {
+  color: #58a6ff;
+
+  margin-bottom: 15px;
+
+  font-size: 1.2rem;
+}
+
+.stats p,
+.complexity-card p {
+  margin-bottom: 12px;
+}
+
+.comparison-count,
+.swap-count {
+  color: #3fb950;
+
+  font-weight: bold;
+}
+
+.best-case,
+.average-case,
+.worst-case,
+.space-case {
+  color: #f2cc60;
+
+  font-weight: bold;
+}
+
+.algorithm-name {
+  color: #58a6ff;
+}
+
+@media (max-width: 768px) {
+  .controls {
+    flex-direction: column;
+  }
+
+  .array-container {
+    height: 350px;
+  }
+
+  .bar {
+    width: 8px;
+  }
+
+  .title {
+    font-size: 1.8rem;
+  }
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <title>AlgoLens</title>
+</head>
+
+<body>
+    <header>
+        <h1 class="title">
+            AlgoLens
+        </h1>
+        <p class="subtitle">
+            Visualize sorting algorithms step by step
+        </p>
+    </header>
+
+    <section class="controls">
+
+        <button class="generate-btn">
+            Generate New Array
+        </button>
+
+        <button class="bubble-btn">
+            Bubble Sort
+        </button>
+
+        <button class="selection-btn">
+            Selection Sort
+        </button>
+
+        <button class="insertion-btn">
+            Insertion Sort
+        </button>
+
+        <div class="slider-container">
+
+            <label>Array Size:</label>
+
+            <input type="range" min="5" max="100" value="20" class="size-slider">
+
+            <span class="size-value">
+                20
+            </span>
+
+        </div>
+
+        <div class="speed-container">
+
+            <label>
+                Speed:
+            </label>
+
+            <input type="range" min="10" max="300" value="100" class="speed-slider">
+
+            <span class="speed-value">
+                100
+            </span>
+
+        </div>
+
+    </section>
+
+    <section class="visualizer">
+
+        <div class="array-container">
+
+        </div>
+
+    </section>
+
+    <section class="info-section">
+
+        <div class="stats">
+            <h2>Statistics</h2>
+
+            <p>
+                Comparisons:
+                <span class="comparison-count">
+                    0
+                </span>
+            </p>
+
+            <p>
+                Swaps:
+                <span class="swap-count">
+                    0
+                </span>
+            </p>
+
+        </div>
+
+        <div class="complexity-card">
+            <h2 class="algorithm-name">
+                Bubble Sort
+            </h2>
+
+            <p>
+                Best: <span class="best-case">O(n)</span>
+            </p>
+
+            <p>
+                Average: <span class="average-case">O(n²)</span>
+            </p>
+
+            <p>
+                Worst: <span class="worst-case">O(n²)</span>
+            </p>
+
+            <p>
+                Space: <span class="space-case">O(1)</span>
+            </p>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
